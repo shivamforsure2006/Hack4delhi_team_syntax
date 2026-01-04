@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2 class="brand">MyDashboard</h2>
+
+        <ul class="menu">
+            <li class="active" onclick="showSection('profile')">👤 Profile</li>
+            <li onclick="showSection('attendance')">📅 Attendance</li>
+            <li onclick="showSection('salary')">💰 Salary</li>
+            <li onclick="logout()">🚪 Logout</li>
+        </ul>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- TOP BAR -->
+        <div class="topbar">
+            <h1 id="sectionTitle">Profile</h1>
+            <span class="user-chip">👋 Welcome, User</span>
+        </div>
+
+        <!-- PROFILE -->
+        <!-- PROFILE -->
+<section id="profile" class="section active">
+
+    <div class="card profile-card">
+
+        <div class="profile-header">
+            <h2>Profile Details</h2>
+            <button id="editBtn" onclick="toggleEdit()">Edit</button>
+        </div>
+
+        <div class="profile-grid">
+
+            <div class="field">
+                <label>Name</label>
+                <input type="text" id="name" disabled>
+            </div>
+
+            <div class="field">
+                <label>Phone</label>
+                <input type="text" id="phone" disabled>
+            </div>
+
+            <div class="field">
+                <label>Email</label>
+                <input type="email" id="email" disabled>
+            </div>
+
+            <div class="field">
+                <label>Role</label>
+                <input type="text" id="role" disabled>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- ATTENDANCE -->
+        <section id="attendance" class="section">
+
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Today</h3>
+                    <p id="attendanceStatus">Not Marked</p>
+                    <button onclick="markAttendance()">Mark Attendance</button>
+                </div>
+
+                <div class="card">
+                    <h3>Monthly Attendance</h3>
+                    <p>22 / 26 Days</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SALARY -->
+        <section id="salary" class="section">
+
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Monthly Salary</h3>
+                    <p>₹50,000</p>
+                </div>
+
+                <div class="card">
+                    <h3>Last Paid</h3>
+                    <p>1 Jan 2026</p>
+                </div>
+
+                <div class="card paid-card">
+                    <h3>Status</h3>
+                    <p>Paid ✅</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

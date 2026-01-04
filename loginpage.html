@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Verification</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="loginpage.css">
+</head>
+<body>
+
+    <!-- NAVBAR (same theme) -->
+    <nav>
+        <div class="logo">MyWebsite</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            
+        </ul>
+    </nav>
+
+    <!-- LOGIN CARD -->
+    <div class="container">
+        <div class="login-box">
+            <h2>Phone Verification</h2>
+            <p>Please enter your details to continue</p>
+
+            <form id="loginForm">
+                <input type="tel" id="phone" placeholder="Enter phone number" required>
+
+                <div class="security-box">
+                    <span id="securityCode">----</span>
+                    <button type="button" id="refresh">↻</button>
+                </div>
+
+                <input type="text" id="userCode" placeholder="Enter security code" required>
+
+                <button type="submit">Verify</button>
+            </form>
+
+            <p id="message"></p>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
